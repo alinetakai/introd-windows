@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Avaliação formativa sobre Windows - PSIDE">
+    <title>Avaliação Aula 1 | Windows - PSIDE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="brand">PSIDE</div>
+            <span class="course">OPERADOR DE COMPUTADOR</span>
+        </header>
+
+        <!-- INTRODUÇÃO -->
+
+        <section id="intro-screen" class="screen active">
+
+            <div class="intro-icon">🖥️</div>
+
+            <span class="eyebrow">AVALIAÇÃO FORMATIVA • AULA 1</span>
+
+            <h1>Vamos testar o que você aprendeu sobre Windows?</h1>
+
+            <p class="intro-description">
+                Chegou a hora de colocar em prática os conhecimentos
+                adquiridos sobre o Windows e seus principais elementos.
+            </p>
+
+            <p class="intro-description">
+                Leia cada questão com atenção e escolha a alternativa
+                que considerar correta. Após cada resposta, você
+                receberá um feedback explicativo.
+            </p>
+
+            <div class="student-field">
+                <label for="student-name">Nome do aluno:</label>
+                <input
+                    type="text"
+                    id="student-name"
+                    placeholder="Digite seu nome (opcional)"
+                    autocomplete="name"
+                >
+            </div>
+
+            <div class="instructions">
+                <span>📝 25 questões</span>
+                <span>🎯 Autocorrigível</span>
+                <span>📊 Resultado por assunto</span>
+            </div>
+
+            <button id="start-btn" class="primary-btn">
+                Iniciar avaliação →
+            </button>
+
+        </section>
+
+
+        <!-- QUESTIONÁRIO -->
+
+        <section id="quiz-screen" class="screen">
+
+            <div class="quiz-top">
+                <span id="question-counter">Questão 1 de 25</span>
+                <span id="progress-percent">4%</span>
+            </div>
+
+            <div
+                id="progress-track"
+                class="progress-track"
+                role="progressbar"
+                aria-label="Progresso da avaliação"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+            >
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <div class="question-area">
+
+                <span id="question-category" class="category"></span>
+
+                <h2 id="question-text"></h2>
+
+                <p class="instruction">
+                    Analise a situação e selecione a melhor resposta:
+                </p>
+
+                <div
+                    id="options-container"
+                    class="options-container"
+                ></div>
+
+                <div
+                    id="feedback"
+                    class="feedback"
+                    aria-live="polite"
+                    hidden
+                >
+                    <strong id="feedback-title"></strong>
+                    <p id="feedback-text"></p>
+                </div>
+
+            </div>
+
+            <div class="navigation">
+
+                <button id="previous-btn" class="secondary-btn">
+                    ← Anterior
+                </button>
+
+                <button id="next-btn" class="primary-btn" disabled>
+                    Próxima →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTADO -->
+
+        <section id="result-screen" class="screen">
+
+            <div class="result-icon">🏆</div>
+
+            <span class="eyebrow">AVALIAÇÃO CONCLUÍDA</span>
+
+            <h1 id="result-greeting">Parabéns!</h1>
+
+            <p class="result-description">
+                Confira seu desempenho na avaliação sobre a primeira
+                aula do módulo de Windows.
+            </p>
+
+            <div class="score-card">
+
+                <span class="score-label">SEU RESULTADO</span>
+
+                <div class="score-number">
+                    <span id="score-percentage">0</span>%
+                </div>
+
+                <p id="score-description"></p>
+
+                <div class="score-details">
+
+                    <div>
+                        <strong id="correct-count">0</strong>
+                        <span>Acertos</span>
+                    </div>
+
+                    <div>
+                        <strong id="incorrect-count">0</strong>
+                        <span>Erros</span>
+                    </div>
+
+                    <div>
+                        <strong id="total-count">25</strong>
+                        <span>Questões</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h2 class="section-title">
+                Desempenho por assunto
+            </h2>
+
+            <div id="category-results" class="category-results"></div>
+
+            <div class="final-message">
+                <h3>💡 Seu aprendizado</h3>
+                <p id="final-feedback"></p>
+            </div>
+
+            <div class="result-actions">
+
+                <button id="review-btn" class="secondary-btn">
+                    Revisar respostas
+                </button>
+
+                <button id="restart-btn" class="primary-btn">
+                    Refazer avaliação
+                </button>
+
+            </div>
+
+            <p class="teacher-note">
+                Continue praticando! Conhecer os recursos do Windows
+                é um passo importante para utilizar o computador
+                com autonomia e produtividade.
+            </p>
+
+        </section>
+
+
+        <footer>
+            <p>PSIDE • Tecnologia, conhecimento e criatividade.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
